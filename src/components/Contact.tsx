@@ -147,7 +147,7 @@ const Contact = () => {
                   onClick={() => window.open("tel:+5516988038137", "_self")}
                   variant="outline"
                   size="lg"
-                  className="border-2 border-white text-white hover:bg-white hover:text-astrea-blue px-8 py-4 text-lg w-full font-bold shadow-lg"
+                  className="border-2 border-white text-white hover:bg-white/10 hover:text-white hover:border-white px-8 py-4 text-lg w-full font-bold shadow-lg backdrop-blur-sm bg-white/5"
                 >
                   <Phone className="w-6 h-6 mr-2" />
                   Ligar Agora
