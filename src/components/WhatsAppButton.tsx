@@ -12,14 +12,14 @@ const WhatsAppButton = () => {
   return (
     <button
       onClick={handleWhatsAppClick}
-      className="whatsapp-float group"
+      className="whatsapp-float group flex items-center justify-center"
       aria-label="Falar no WhatsApp com ASTREA CONTABILIDADE"
       title="Falar no WhatsApp"
     >
       <img 
         src="/lovable-uploads/9feadc47-de78-4076-8098-ca9dee170107.png" 
         alt="WhatsApp" 
-        className="w-12 h-12 group-hover:scale-110 transition-transform duration-300"
+        className="w-10 h-10 group-hover:scale-110 transition-transform duration-300"
       />
       
       {/* Pulse animation */}
