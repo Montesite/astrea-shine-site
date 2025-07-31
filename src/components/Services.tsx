@@ -71,7 +71,7 @@ const Services = () => {
           <h2 className="text-4xl lg:text-5xl font-bold text-astrea-blue mb-6 font-serif">
             Nossos Serviços
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl text-gray-700 max-w-3xl mx-auto leading-relaxed font-medium">
             Oferecemos um portfólio completo de serviços contábeis e periciais, 
             sempre com excelência técnica e compromisso com seus resultados.
           </p>
@@ -81,17 +81,17 @@ const Services = () => {
         <div className="mb-20">
           <div className="text-center mb-12">
             <h3 className="text-3xl font-bold text-astrea-blue mb-4 font-serif">Contabilidade</h3>
-            <p className="text-lg text-gray-600">Soluções completas para a gestão contábil do seu negócio</p>
+            <p className="text-lg text-gray-700 font-medium">Soluções completas para a gestão contábil do seu negócio</p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {contabilityServices.map((service, index) => (
-              <div key={index} className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:transform hover:scale-105 animate-slide-up">
+              <div key={index} className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:transform hover:scale-105 animate-slide-up border border-gray-200">
                 <div className="bg-astrea-light-blue p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 text-astrea-blue">
                   {service.icon}
                 </div>
                 <h4 className="text-xl font-bold text-astrea-blue mb-4 font-serif">{service.title}</h4>
-                <p className="text-gray-600 leading-relaxed">{service.description}</p>
+                <p className="text-gray-700 leading-relaxed font-medium">{service.description}</p>
               </div>
             ))}
           </div>
@@ -101,34 +101,34 @@ const Services = () => {
         <div className="mb-16">
           <div className="text-center mb-12">
             <h3 className="text-3xl font-bold text-astrea-blue mb-4 font-serif">Perícia</h3>
-            <p className="text-lg text-gray-600">Laudos técnicos especializados com rigor científico e imparcialidade</p>
+            <p className="text-lg text-gray-700 font-medium">Laudos técnicos especializados com rigor científico e imparcialidade</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
             {periciasServices.map((service, index) => (
-              <div key={index} className="bg-astrea-blue rounded-2xl p-8 text-white hover:bg-astrea-dark-blue transition-all duration-300 hover:transform hover:scale-105 animate-slide-up">
+              <div key={index} className="bg-astrea-blue rounded-2xl p-8 text-white hover:bg-astrea-dark-blue transition-all duration-300 hover:transform hover:scale-105 animate-slide-up shadow-lg">
                 <div className="bg-astrea-gold p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6 text-astrea-dark-blue">
                   {service.icon}
                 </div>
-                <h4 className="text-xl font-bold mb-4 font-serif">{service.title}</h4>
-                <p className="text-white/90 leading-relaxed">{service.description}</p>
+                <h4 className="text-xl font-bold mb-4 font-serif text-white">{service.title}</h4>
+                <p className="text-white leading-relaxed font-medium">{service.description}</p>
               </div>
             ))}
           </div>
         </div>
 
         {/* Call to Action */}
-        <div className="bg-gradient-to-r from-astrea-blue to-astrea-dark-blue rounded-3xl p-12 text-center text-white animate-scale-in">
-          <h3 className="text-3xl font-bold mb-4 font-serif">
+        <div className="bg-gradient-to-r from-astrea-blue to-astrea-dark-blue rounded-3xl p-12 text-center text-white animate-scale-in shadow-xl">
+          <h3 className="text-3xl font-bold mb-4 font-serif text-white">
             Precisa de nossos serviços?
           </h3>
-          <p className="text-xl mb-8 text-white/90">
+          <p className="text-xl mb-8 text-white font-medium">
             Entre em contato conosco e descubra como podemos ajudar sua empresa a crescer com segurança.
           </p>
           <Button 
             onClick={scrollToContact}
             size="lg"
-            className="bg-astrea-gold hover:bg-astrea-gold/90 text-astrea-dark-blue font-semibold px-8 py-4 text-lg"
+            className="bg-astrea-gold hover:bg-astrea-gold/90 text-astrea-dark-blue font-bold px-8 py-4 text-lg shadow-lg"
           >
             Solicitar Orçamento
           </Button>

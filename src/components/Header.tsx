@@ -38,7 +38,7 @@ const Header: React.FC<HeaderProps> = ({ activeSection }) => {
   return (
     <header 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-astrea-blue/95 backdrop-blur-md shadow-lg' : 'bg-astrea-blue'
+        isScrolled ? 'bg-astrea-blue/98 backdrop-blur-md shadow-lg' : 'bg-astrea-blue'
       }`}
     >
       <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
@@ -61,8 +61,8 @@ const Header: React.FC<HeaderProps> = ({ activeSection }) => {
             <li key={item.id}>
               <button
                 onClick={() => scrollToSection(item.id)}
-                className={`nav-link ${
-                  activeSection === item.id ? 'active' : ''
+                className={`nav-link text-base font-semibold ${
+                  activeSection === item.id ? 'active text-white' : 'text-white/95 hover:text-white'
                 }`}
                 aria-label={`Navegar para seção ${item.label}`}
               >
@@ -83,14 +83,16 @@ const Header: React.FC<HeaderProps> = ({ activeSection }) => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <div className="absolute top-full left-0 right-0 bg-astrea-blue/95 backdrop-blur-md shadow-lg md:hidden">
+          <div className="absolute top-full left-0 right-0 bg-astrea-blue/98 backdrop-blur-md shadow-lg md:hidden">
             <ul className="py-4">
               {navItems.map((item) => (
                 <li key={item.id}>
                   <button
                     onClick={() => scrollToSection(item.id)}
-                    className={`block w-full text-left px-6 py-3 text-white/90 hover:text-white hover:bg-white/10 transition-colors ${
-                      activeSection === item.id ? 'text-white bg-white/20' : ''
+                    className={`block w-full text-left px-6 py-3 font-medium text-base transition-colors ${
+                      activeSection === item.id 
+                        ? 'text-white bg-white/20' 
+                        : 'text-white/95 hover:text-white hover:bg-white/10'
                     }`}
                   >
                     {item.label}
