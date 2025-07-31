@@ -1,6 +1,5 @@
 
 import React from 'react';
-import { MessageCircle } from 'lucide-react';
 
 const WhatsAppButton = () => {
   const handleWhatsAppClick = () => {
@@ -17,7 +16,11 @@ const WhatsAppButton = () => {
       aria-label="Falar no WhatsApp com ASTREA CONTABILIDADE"
       title="Falar no WhatsApp"
     >
-      <MessageCircle className="w-7 h-7 group-hover:scale-110 transition-transform duration-300" />
+      <img 
+        src="/lovable-uploads/9feadc47-de78-4076-8098-ca9dee170107.png" 
+        alt="WhatsApp" 
+        className="w-12 h-12 group-hover:scale-110 transition-transform duration-300"
+      />
       
       {/* Pulse animation */}
       <div className="absolute inset-0 rounded-full bg-green-500 animate-ping opacity-20"></div>
