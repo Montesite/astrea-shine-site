@@ -126,7 +126,7 @@
     scroll-behavior: smooth;
   }
 
-  /* Estilização para links de navegação */
+  /* Estilização para links de navegação - Header azul original */
   .nav-link {
     @apply relative text-white/95 hover:text-white transition-all duration-300 font-medium;
   }
@@ -145,6 +145,28 @@
   }
 
   .nav-link.active::after {
+    @apply w-full;
+  }
+
+  /* Estilização para links de navegação - Header branco */
+  .nav-link-dark {
+    @apply relative text-gray-700 hover:text-astrea-blue transition-all duration-300 font-medium;
+  }
+
+  .nav-link-dark::after {
+    content: '';
+    @apply absolute -bottom-1 left-0 w-0 h-0.5 bg-astrea-blue transition-all duration-300;
+  }
+
+  .nav-link-dark:hover::after {
+    @apply w-full;
+  }
+
+  .nav-link-dark.active {
+    @apply text-astrea-blue font-semibold;
+  }
+
+  .nav-link-dark.active::after {
     @apply w-full;
   }
 

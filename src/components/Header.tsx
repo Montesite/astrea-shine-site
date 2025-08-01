@@ -38,7 +38,7 @@ const Header: React.FC<HeaderProps> = ({ activeSection }) => {
   return (
     <header 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-astrea-blue/98 backdrop-blur-md shadow-lg' : 'bg-astrea-blue'
+        isScrolled ? 'bg-white/98 backdrop-blur-md shadow-lg' : 'bg-white'
       }`}
     >
       <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
@@ -61,8 +61,8 @@ const Header: React.FC<HeaderProps> = ({ activeSection }) => {
             <li key={item.id}>
               <button
                 onClick={() => scrollToSection(item.id)}
-                className={`nav-link text-base font-semibold ${
-                  activeSection === item.id ? 'active text-white' : 'text-white/95 hover:text-white'
+                className={`nav-link-dark text-base font-semibold ${
+                  activeSection === item.id ? 'active text-astrea-blue' : 'text-gray-700 hover:text-astrea-blue'
                 }`}
                 aria-label={`Navegar para seção ${item.label}`}
               >
@@ -74,7 +74,7 @@ const Header: React.FC<HeaderProps> = ({ activeSection }) => {
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden text-white p-2"
+          className="md:hidden text-gray-700 p-2"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label="Abrir menu de navegação"
         >
@@ -83,7 +83,7 @@ const Header: React.FC<HeaderProps> = ({ activeSection }) => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <div className="absolute top-full left-0 right-0 bg-astrea-blue/98 backdrop-blur-md shadow-lg md:hidden">
+          <div className="absolute top-full left-0 right-0 bg-white/98 backdrop-blur-md shadow-lg md:hidden">
             <ul className="py-4">
               {navItems.map((item) => (
                 <li key={item.id}>
@@ -91,8 +91,8 @@ const Header: React.FC<HeaderProps> = ({ activeSection }) => {
                     onClick={() => scrollToSection(item.id)}
                     className={`block w-full text-left px-6 py-3 font-medium text-base transition-colors ${
                       activeSection === item.id 
-                        ? 'text-white bg-white/20' 
-                        : 'text-white/95 hover:text-white hover:bg-white/10'
+                        ? 'text-astrea-blue bg-astrea-light-blue' 
+                        : 'text-gray-700 hover:text-astrea-blue hover:bg-gray-50'
                     }`}
                   >
                     {item.label}
