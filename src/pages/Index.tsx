@@ -4,6 +4,7 @@ import Header from '../components/Header';
 import Hero from '../components/Hero';
 import About from '../components/About';
 import Services from '../components/Services';
+import EgestorERP from '../components/EgestorERP';
 import Location from '../components/Location';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
@@ -50,6 +51,10 @@ const Index = () => {
         
         <section id="servicos">
           <Services />
+        </section>
+        
+        <section id="egestor">
+          <EgestorERP />
         </section>
         
         <section id="localizacao">
